@@ -25,9 +25,9 @@ const fr = {
   /** Séparateur « libellé : valeur » (espace avant les deux-points en français). */
   colon: ' : ',
   meta: {
-    title: 'Nabil Adamou | Ingénieur logiciel Full-Stack & Mobile',
+    title: 'Nabil Adamou | Product Engineer Full-Stack & Mobile',
     description:
-      'Portfolio de Nabil Adamou (Wizarddev), ingénieur logiciel Full-Stack et Mobile basé à Lomé : Angular, Spring Boot, Django, Flutter. Disponible pour des missions freelance.',
+      'Portfolio de Nabil Adamou (Wizarddev), Product Engineer Full-Stack et Mobile basé à Lomé : Angular, Spring Boot, Django, Flutter. Disponible pour des missions freelance.',
   },
   controls: {
     language: 'Langue',
@@ -45,11 +45,11 @@ const fr = {
     contact: 'Contact',
   } as Record<string, string>,
   header: {
-    tagline: 'Ingénieur logiciel · Full-Stack & Mobile',
+    tagline: 'Product Engineer · Full-Stack & Mobile',
     available: 'Disponible pour des missions freelance.',
     contactMe: 'Me contacter',
     cv: 'CV',
-    cvTitle: 'Télécharger le CV de Nabil Adamou (PDF, 275 Ko)',
+    cvTitle: 'Télécharger le CV de Nabil Adamou (PDF, 262 Ko)',
   },
   bio: {
     title: 'Biographie',
@@ -149,9 +149,9 @@ export type Translations = typeof fr;
 const en: Translations = {
   colon: ': ',
   meta: {
-    title: 'Nabil Adamou | Full-Stack & Mobile Software Engineer',
+    title: 'Nabil Adamou | Full-Stack & Mobile Product Engineer',
     description:
-      'Portfolio of Nabil Adamou (Wizarddev), Full-Stack and Mobile software engineer based in Lomé: Angular, Spring Boot, Django, Flutter. Available for freelance work.',
+      'Portfolio of Nabil Adamou (Wizarddev), Full-Stack and Mobile Product Engineer based in Lomé: Angular, Spring Boot, Django, Flutter. Available for freelance work.',
   },
   controls: {
     language: 'Language',
@@ -169,11 +169,11 @@ const en: Translations = {
     contact: 'Contact',
   },
   header: {
-    tagline: 'Software Engineer · Full-Stack & Mobile',
+    tagline: 'Product Engineer · Full-Stack & Mobile',
     available: 'Available for freelance work.',
     contactMe: 'Get in touch',
     cv: 'CV',
-    cvTitle: "Download Nabil Adamou's CV (PDF in French, 275 KB)",
+    cvTitle: "Download Nabil Adamou's CV (PDF in French, 262 KB)",
   },
   bio: {
     title: 'Biography',
